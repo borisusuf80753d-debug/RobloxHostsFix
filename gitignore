@@ -1,0 +1,11 @@
+# Служебные файлы Windows
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Логи и локальные артефакты
+log.txt
+*.log
+
+# Git
+.git/
