@@ -1,5 +1,5 @@
 # RobloxHostsFix
-
+UPDATE (5. After that there is nothing left to do: the scheduled task verifies and refreshes the addresses automatically on every sign-in.) - Auto reg Not work
 A small Windows script that restores image loading in Roblox (game icons, avatars, thumbnails) when your ISP's DNS servers fail to resolve IP addresses for Roblox CDN domains (`*.rbxcdn.com`).
 
 ## How it works
